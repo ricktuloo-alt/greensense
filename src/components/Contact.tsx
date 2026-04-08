@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { MagneticElement } from './MagneticElement';
 import { RevealText } from './RevealText';
 
 export const Contact = () => {

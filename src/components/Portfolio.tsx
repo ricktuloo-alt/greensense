@@ -1,8 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import { RevealText } from './RevealText';
-import { MagneticElement } from './MagneticElement';
-
 import { Link } from 'react-router-dom';
 import { projectsData } from '../data/projects';
 
