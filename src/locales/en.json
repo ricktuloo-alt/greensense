@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "philosophy": "Philosophy",
+    "expertise": "Expertise",
+    "portfolio": "Portfolio",
+    "consultation": "Consultation"
+  },
+  "hero": {
+    "bg1": "Botanical",
+    "bg2": "Artistry",
+    "title": "Elevate Your Sanctuary.",
+    "subtitle": "We sculpt spaces where architectural precision organically converges with raw botanical luxury.",
+    "cta": "Begin The Journey",
+    "badge1": "Est. 2010",
+    "badge2": "Bespoke Spaces"
+  },
+  "philosophy": {
+    "label": "01 // The Philosophy",
+    "quote": "We believe a garden is not merely viewed; it is felt. It is the silent poetry of the earth, arranged for those who understand the language of profound tranquility.",
+    "author": "The Green Sense Landscape Group"
+  },
+  "beforeAfter": {
+    "label": "03 // Metamorphosis",
+    "title": "Vision to",
+    "titleStrong": "Reality",
+    "body": "We don't just clear land; we carve breathless sanctuaries out of overwhelming chaos. Engage the panel to witness the paradigm shift.",
+    "before": "BEFORE",
+    "after": "AFTER",
+    "estate": "The Wellington Estate",
+    "duration": "Duration: 8 Weeks"
+  },
+  "portfolio": {
+    "label": "04 // Curated Work",
+    "title": "Living Masterpieces.",
+    "btn": "View Collection",
+    "projects": {
+      "p1": { "category": "Modern Patio", "title": "The Arcadia Residence" },
+      "p2": { "category": "Zen Garden", "title": "Serenity Stones" },
+      "p3": { "category": "Night Lighting", "title": "Lumina Pathways" },
+      "p4": { "category": "Lush Greenery", "title": "Botanical Canopy" }
+    }
+  },
+  "contact": {
+    "label": "06 // Connect",
+    "title": "Begin Your Project.",
+    "body": "Reach out to our master designers to outline your vision and request a bespoke consultation.",
+    "emailLabel": "Electronic Mail",
+    "phoneLabel": "Direct Line",
+    "formName": "Name",
+    "formNamePlaceholder": "E.g., John Doe",
+    "formEmail": "Email",
+    "formEmailPlaceholder": "your@email.com",
+    "formMessage": "Message",
+    "formMessagePlaceholder": "Detail your vision...",
+    "formSubmit": "Submit Inquiry",
+    "rights": "© 2026 Green Sense Landscape. All rights reserved."
+  }
+}

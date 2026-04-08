@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "philosophy": "Felsefe",
+    "expertise": "Uzmanlık",
+    "portfolio": "Portfolyo",
+    "consultation": "Danışmanlık"
+  },
+  "hero": {
+    "bg1": "Botanik",
+    "bg2": "Sanat",
+    "title": "Evinizi Yüceltin.",
+    "subtitle": "Mimari hassasiyetin ham botanik lüksle organik olarak birleştiği alanlar şekillendiriyoruz.",
+    "cta": "Yolculuğa Başlayın",
+    "badge1": "Kuruluş 2010",
+    "badge2": "Özel Tasarım"
+  },
+  "philosophy": {
+    "label": "01 // Felsefemiz",
+    "quote": "Bize göre bir bahçe sadece izlenmez; hissedilir. O, derin huzurun dilini anlayanlar için düzenlenmiş dünyanın sessiz şiiridir.",
+    "author": "The Green Sense Landscape Group"
+  },
+  "beforeAfter": {
+    "label": "03 // Dönüşüm",
+    "title": "Vizyondan",
+    "titleStrong": "Gerçeğe",
+    "body": "Sadece araziyi temizlemiyoruz; boğucu karmaşanın içinden nefes alan mabetler yontuyoruz. Paradigma değişimine tanık olmak için paneli kaydırın.",
+    "before": "ÖNCESİ",
+    "after": "SONRASI",
+    "estate": "Wellington Malikânesi",
+    "duration": "Süre: 8 Hafta"
+  },
+  "portfolio": {
+    "label": "04 // Seçkin İşler",
+    "title": "Yaşayan Başyapıtlar.",
+    "btn": "Koleksiyonu İncele",
+    "projects": {
+      "p1": { "category": "Modern Teras", "title": "Arcadia Konağı" },
+      "p2": { "category": "Zen Bahçesi", "title": "Huzur Taşları" },
+      "p3": { "category": "Gece Aydınlatması", "title": "Lumina Yolları" },
+      "p4": { "category": "Yemyeşil Bitki", "title": "Botanik Kanopi" }
+    }
+  },
+  "contact": {
+    "label": "06 // İletişim",
+    "title": "Projenize Başlayın.",
+    "body": "Vizyonunuzu taslağa dökmek ve özel bir danışmanlık talep etmek için usta tasarımcılarımızla iletişime geçin.",
+    "emailLabel": "Elektronik Posta",
+    "phoneLabel": "Direkt Hat",
+    "formName": "İsim",
+    "formNamePlaceholder": "Örn. Ali Yılmaz",
+    "formEmail": "E-posta",
+    "formEmailPlaceholder": "adresiniz@email.com",
+    "formMessage": "Mesaj",
+    "formMessagePlaceholder": "Vizyonunuzun detayları...",
+    "formSubmit": "Talebi Gönder",
+    "rights": "© 2026 Green Sense Landscape. Tüm hakları saklıdır."
+  }
+}
